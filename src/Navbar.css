@@ -1,0 +1,101 @@
+/* MAIN NAVBAR */
+.pro-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 30px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  font-family: "Poppins", sans-serif;
+}
+
+/* LOGO */
+.pro-logo a {
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* MENU ITEMS */
+.pro-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.pro-menu li a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.pro-menu li a:hover {
+  color: #e63946;
+}
+
+/* RIGHT SIDE ICONS */
+.pro-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+/* CART ICON */
+.pro-cart {
+  position: relative;
+  font-size: 22px;
+  cursor: pointer;
+  color: #222;
+}
+
+.pro-cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #e63946;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 12px;
+}
+
+/* PROFILE ICON */
+.pro-profile {
+  font-size: 22px;
+  cursor: pointer;
+  color: #222;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: #e63946;
+  color: white !important;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #c72e3a;
+}
+
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
